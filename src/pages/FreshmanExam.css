@@ -1,0 +1,613 @@
+.freshman-page {
+  position: relative;
+  color: #ffffff;
+  background: radial-gradient(circle at top left, rgba(255, 120, 0, 0.18), transparent 55%),
+              linear-gradient(180deg, #160a25, #1b1230 45%, #160a25 100%);
+  min-height: 100vh;
+  padding-bottom: 6rem;
+}
+
+.freshman-page section {
+  position: relative;
+  z-index: 1;
+}
+
+.freshman-hero {
+  position: relative;
+  min-height: 48vh;
+  display: flex;
+  align-items: center;
+  padding: 3rem 0 2.5rem;
+  overflow: hidden;
+}
+
+.freshman-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top right, rgba(255, 153, 51, 0.35), transparent 55%);
+  opacity: 0.8;
+}
+
+.freshman-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: url('https://grainy-gradients.vercel.app/noise.svg');
+  opacity: 0.33;
+  mix-blend-mode: screen;
+}
+
+.freshman-hero-content {
+  position: relative;
+  width: min(1100px, 90vw);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.7rem;
+}
+
+.freshman-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: rgba(255, 225, 200, 0.75);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.freshman-back-link:hover {
+  color: #ffc27a;
+}
+
+.freshman-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.freshman-hero-text h1 {
+  font-size: clamp(2.8rem, 5vw, 4rem);
+  margin: 0.75rem 0 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.freshman-badge {
+  display: inline-block;
+  padding: 0.35rem 1.1rem;
+  background: rgba(255, 153, 51, 0.25);
+  color: #ffca8c;
+  border: 1px solid rgba(255, 153, 51, 0.4);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.freshman-subtitle {
+  font-size: 1.15rem;
+  line-height: 1.75;
+  color: rgba(255, 230, 215, 0.88);
+  margin-bottom: 1.6rem;
+}
+
+.freshman-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+  margin-bottom: 1.6rem;
+}
+
+.freshman-meta h4 {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 214, 185, 0.7);
+  margin-bottom: 0.4rem;
+}
+
+.freshman-meta p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: rgba(255, 236, 225, 0.85);
+}
+
+.freshman-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.freshman-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 153, 51, 0.45);
+  background: rgba(255, 153, 51, 0.2);
+  color: #ffce99;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.freshman-link.secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 240, 230, 0.9);
+  border-color: rgba(255, 240, 230, 0.2);
+}
+
+.freshman-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(255, 153, 51, 0.25);
+}
+
+.freshman-link-icon {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.freshman-hero-preview {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 225, 205, 0.12);
+  box-shadow: 0 22px 55px rgba(22, 8, 35, 0.55);
+  max-height: 470px;
+}
+
+.freshman-hero-preview::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(255, 153, 51, 0.25), transparent 55%);
+  mix-blend-mode: screen;
+}
+
+.freshman-hero-preview img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.freshman-overview,
+.freshman-gallery,
+.freshman-outcomes {
+  width: min(1100px, 90vw);
+  margin: 0 auto;
+  padding: 2.6rem 0;
+}
+
+.freshman-section-header {
+  max-width: 720px;
+  margin-bottom: 1.6rem;
+}
+
+.freshman-section-header h2 {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.freshman-section-header p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: rgba(255, 230, 215, 0.78);
+}
+
+.freshman-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.freshman-feature-card {
+  padding: 2rem;
+  border-radius: 16px;
+  background: rgba(26, 14, 46, 0.85);
+  border: 1px solid rgba(255, 225, 205, 0.1);
+  box-shadow: 0 18px 45px rgba(18, 8, 34, 0.45);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.freshman-feature-card:hover {
+  transform: translateY(-10px);
+  border-color: rgba(255, 153, 51, 0.35);
+}
+
+.freshman-feature-card .feature-icon {
+  font-size: 1.7rem;
+  color: #ffbd73;
+  margin-bottom: 1.1rem;
+}
+
+.freshman-feature-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.freshman-feature-card p {
+  color: rgba(255, 230, 215, 0.72);
+  line-height: 1.7;
+}
+
+.freshman-gallery-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  position: relative;
+  padding-left: clamp(0.75rem, 3vw, 2.5rem);
+  padding-right: clamp(0.75rem, 3vw, 2.5rem);
+  margin-top: 0.5rem;
+}
+
+.freshman-gallery-list::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 1rem;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 225, 205, 0.08),
+    rgba(255, 153, 51, 0.45),
+    rgba(255, 225, 205, 0.08)
+  );
+  transform: translateX(-50%);
+  opacity: 0.5;
+}
+
+.freshman-gallery-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 225, 205, 0.1);
+  background: rgba(26, 14, 46, 0.7);
+  overflow: hidden;
+  padding: 1.45rem;
+  max-width: min(520px, 90vw);
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.35s ease, border-color 0.3s ease, box-shadow 0.3s ease, opacity 0.4s ease;
+  opacity: 0;
+}
+
+.freshman-gallery-card.align-left {
+  align-self: flex-start;
+  transform: translateX(-50px);
+}
+
+.freshman-gallery-card.align-right {
+  align-self: flex-end;
+  transform: translateX(50px);
+}
+
+.freshman-gallery-card.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.freshman-gallery-card:hover {
+  border-color: rgba(255, 153, 51, 0.35);
+  box-shadow: 0 18px 38px rgba(18, 8, 34, 0.45);
+  transform: translateY(-6px);
+}
+
+.freshman-gallery-card.align-left.visible:hover {
+  transform: translate(-2px, -6px);
+}
+
+.freshman-gallery-card.align-right.visible:hover {
+  transform: translate(2px, -6px);
+}
+
+.freshman-gallery-card.visible .freshman-gallery-media img {
+  animation: freshmanFloat 8s ease-in-out infinite;
+}
+
+.freshman-gallery-ribbon {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 153, 51, 0.35),
+    rgba(255, 153, 51, 0.05)
+  );
+  opacity: 0.7;
+}
+
+.freshman-gallery-card.align-left .freshman-gallery-ribbon {
+  left: -2.6rem;
+}
+
+.freshman-gallery-card.align-right .freshman-gallery-ribbon {
+  right: -2.6rem;
+}
+
+.freshman-gallery-media {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 225, 205, 0.12);
+  position: relative;
+}
+
+.freshman-gallery-media::after {
+  content: 'View';
+  position: absolute;
+  bottom: 0.7rem;
+  right: 1rem;
+  background: rgba(255, 153, 51, 0.85);
+  color: #2d1428;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  transition: transform 0.3s ease;
+}
+
+.freshman-gallery-card:hover .freshman-gallery-media::after {
+  transform: translateY(-3px);
+}
+
+.freshman-gallery-media img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.freshman-gallery-info h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.freshman-gallery-info p {
+  margin: 0.25rem 0 0;
+  color: rgba(255, 230, 215, 0.74);
+  line-height: 1.65;
+}
+
+.freshman-outcomes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.freshman-outcome-card {
+  padding: 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 225, 205, 0.1);
+  background: rgba(26, 14, 46, 0.68);
+  text-align: center;
+  box-shadow: 0 18px 45px rgba(18, 8, 34, 0.45);
+}
+
+.freshman-outcome-number {
+  display: block;
+  font-size: clamp(2.4rem, 4vw, 3.1rem);
+  font-weight: 700;
+  color: #ffbd73;
+  margin-bottom: 0.8rem;
+}
+
+.freshman-outcome-card p {
+  margin: 0;
+  color: rgba(255, 230, 215, 0.76);
+  line-height: 1.7;
+}
+
+.freshman-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: grid;
+  place-items: center;
+}
+
+.freshman-lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 8, 34, 0.85);
+  backdrop-filter: blur(12px);
+}
+
+.freshman-lightbox-content {
+  position: relative;
+  width: min(90vw, 1100px);
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 2rem 2.5rem 2.5rem;
+  background: rgba(22, 12, 34, 0.92);
+  border: 1px solid rgba(255, 225, 205, 0.18);
+  border-radius: 18px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+}
+
+.freshman-lightbox-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  font-size: 1.75rem;
+  color: rgba(255, 230, 215, 0.8);
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.freshman-lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: none;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 153, 51, 0.22);
+  border: 1px solid rgba(255, 153, 51, 0.4);
+  color: #ffce99;
+  cursor: pointer;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.freshman-lightbox-nav.left {
+  left: -1.5rem;
+}
+
+.freshman-lightbox-nav.right {
+  right: -1.5rem;
+}
+
+.freshman-lightbox-nav:hover {
+  transform: translateY(-50%) scale(1.05);
+  background: rgba(255, 153, 51, 0.35);
+}
+
+.freshman-lightbox-media {
+  width: 100%;
+  max-height: 60vh;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 225, 205, 0.15);
+  background: rgba(19, 9, 32, 0.95);
+}
+
+.freshman-lightbox-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.freshman-lightbox-caption {
+  text-align: center;
+  max-width: 720px;
+}
+
+.freshman-lightbox-caption h3 {
+  margin-bottom: 0.6rem;
+}
+
+.freshman-lightbox-caption p {
+  color: rgba(255, 230, 215, 0.74);
+  line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+  .freshman-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .freshman-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .freshman-feature-grid,
+  .freshman-outcomes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .freshman-gallery-list {
+    padding-left: clamp(0.5rem, 2.5vw, 2rem);
+    padding-right: clamp(0.5rem, 2.5vw, 2rem);
+  }
+
+  .freshman-gallery-card.align-left .freshman-gallery-ribbon {
+    left: -2rem;
+  }
+
+  .freshman-gallery-card.align-right .freshman-gallery-ribbon {
+    right: -2rem;
+  }
+
+  .freshman-lightbox-nav.left {
+    left: 0.5rem;
+  }
+
+  .freshman-lightbox-nav.right {
+    right: 0.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .freshman-hero {
+    padding: 5rem 0 3rem;
+  }
+
+  .freshman-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .freshman-feature-grid,
+  .freshman-outcomes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .freshman-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .freshman-gallery-list {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .freshman-gallery-list::before {
+    display: none;
+  }
+
+  .freshman-gallery-card {
+    align-self: center !important;
+    transform: translateY(35px);
+    max-width: 100%;
+  }
+
+  .freshman-gallery-card.visible {
+    transform: translateY(0);
+  }
+
+  .freshman-gallery-card.align-left .freshman-gallery-ribbon,
+  .freshman-gallery-card.align-right .freshman-gallery-ribbon {
+    display: none;
+  }
+
+  .freshman-lightbox-content {
+    padding: 1.75rem;
+  }
+
+  .freshman-lightbox-nav {
+    display: none;
+  }
+}
+
+@keyframes freshmanFloat {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-7px) scale(1.01);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+  }
+}
+
