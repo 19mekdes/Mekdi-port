@@ -49,7 +49,7 @@ const Navbar = () => {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="nav-container">
         <Link to="/" className="nav-logo">
-          <span className="logo-text">RuthGizat.</span>
+          <span className="logo-text">MekdesWale.</span>
         </Link>
         
         <ul className="nav-menu">

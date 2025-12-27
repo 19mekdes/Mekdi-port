@@ -5,10 +5,10 @@ import LoadingSpinner from '../components/Common/LoadingSpinner';
 import { FaArrowRight, FaTrophy, FaChevronDown } from 'react-icons/fa';
 import * as THREE from 'three';
 import './Projects.css';
-import devGenieScreenshot from '../image/dev-genie/Screenshot_8-11-2025_1725_localhost.jpeg';
-import languageLearnScreenshot from '../image/language-learn/Screenshot_8-11-2025_22115_localhost.jpeg';
-import onlineCompilerScreenshot from '../image/online-compiler/Screenshot_8-11-2025_4224_localhost.jpeg';
-import freshmanExamScreenshot from '../image/alpha-exam/Screenshot_8-11-2025_43253_alphafreshmanexam.com.jpeg';
+import parmaProScreenshot from '../image/parma-pro/Screenshot 2025-12-16 222642 pa.jpg';
+import nutrationHarmScreenshot from '../image/nutration-harm/Screenshot 2025-12-16 223613nu1.jpg';
+import doctorAppScreenshot from '../image/doctor-app/Screenshot 2025-12-16 225831doc1.jpg';
+import onlineCourseScreenshot from '../image/online-course/Screenshot 2025-12-16 224533on1.jpg';
 
 const Projects = () => {
   const [projects, setProjects] = useState([]);
@@ -446,8 +446,8 @@ const Projects = () => {
           <div className="projects-hero-content">
             <div className="projects-hero-badge">Available</div>
             <h1 className="projects-hero-name">
-              <span className="projects-hero-name-line">RUTH</span>
-              <span className="projects-hero-name-line">GIZAT</span>
+              <span className="projects-hero-name-line">MEKDES</span>
+              <span className="projects-hero-name-line">WALE</span>
             </h1>
             <h2 className="projects-hero-title">
               Software Engineer / Full-Stack Developer / AI Specialist
@@ -508,7 +508,7 @@ const Projects = () => {
           <div className="projects-tree">
             <div className="tree-node featured-node">
               <Link 
-                to="/projects/dev-genie" 
+                to="/projects/parma-pro" 
                 className="project-tree-item project-tree-item-featured"
               >
                 <div className="tree-node-indicator">
@@ -516,11 +516,11 @@ const Projects = () => {
                 </div>
                 <div className="project-tree-content">
                   <div className="project-item-preview">
-                    <img src={devGenieScreenshot} alt="DevGenie project interface" />
+                    <img src={parmaProScreenshot} alt="Parmapro project interface" />
                   </div>
                   <div className="project-item-content">
                     <div className="project-item-header">
-                      <h3 className="project-item-title">DevGenie</h3>
+                      <h3 className="project-item-title">ParmaPro</h3>
                       <span className="project-item-badge">
                         <FaTrophy className="badge-icon-small" /> Winner
                       </span>
@@ -580,11 +580,11 @@ const Projects = () => {
                       <div className="project-tree-content">
                         <div className="project-item-preview">
                           {isLingualLearn ? (
-                            <img src={languageLearnScreenshot} alt="Lingual Learn project interface" />
+                            <img src={nutrationHarmScreenshot} alt="Lingual Learn project interface" />
                           ) : isOnlineCompiler ? (
-                            <img src={onlineCompilerScreenshot} alt="Online Web Compiler interface" />
+                            <img src={doctorAppScreenshot} alt="Online Web Compiler interface" />
                           ) : isFreshmanExam ? (
-                            <img src={freshmanExamScreenshot} alt="Freshman Exam portal interface" />
+                            <img src={onlineCourseScreenshot} alt="Freshman Exam portal interface" />
                           ) : project.image_url ? (
                             <img src={project.image_url} alt={project.title} />
                           ) : (

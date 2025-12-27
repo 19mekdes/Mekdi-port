@@ -1,12 +1,12 @@
 import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { FaGithub, FaLinkedin, FaTwitter, FaEnvelope, FaTrophy, FaArrowRight, FaChevronDown } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaTwitter, FaEnvelope,  FaArrowRight, FaChevronDown } from 'react-icons/fa';
 import * as THREE from 'three';
 import './Home.css';
-import devGenieScreenshot from '../image/dev-genie/Screenshot_8-11-2025_1725_localhost.jpeg';
-import languageLearnScreenshot from '../image/language-learn/Screenshot_8-11-2025_22115_localhost.jpeg';
-import onlineCompilerScreenshot from '../image/online-compiler/Screenshot_8-11-2025_4224_localhost.jpeg';
-import freshmanExamScreenshot from '../image/alpha-exam/Screenshot_8-11-2025_43253_alphafreshmanexam.com.jpeg';
+import ParmaProScreenshot from '../image/parma-pro/Screenshot 2025-12-16 222642 pa.jpg';
+import NutrationHarmScreenshot from '../image/nutration-harm/Screenshot 2025-12-16 223613nu1.jpg';
+import DoctorAppScreenshot from '../image/doctor-app/Screenshot 2025-12-16 225831doc1.jpg';
+import  OnlineCourseScreenshot from '../image/online-course/Screenshot 2025-12-16 224533on1.jpg';
 
 const Home = () => {
   const sectionRefs = useRef([]);
@@ -479,7 +479,7 @@ const Home = () => {
       <section className="hero-section" id="home">
         <div className="hero-container">
           <div className="hero-content">
-            <h1 className="hero-name">RUTH GIZAT</h1>
+            <h1 className="hero-name">MEKDES WALE</h1>
             <h2 className="hero-title">SOFTWARE ENGINEER, FULL-STACK & AI DEVELOPER.</h2>
             
             <div className="featured-in-section">
@@ -540,7 +540,7 @@ const Home = () => {
                 Frontend Dev<br />React
               </h3>
               <p className="expertise-description">
-                I have a good development experience in HTML, CSS, JS, React, Node.js, MySQL frameworks for 3+ years.
+                I have a good development experience in HTML, CSS, JS, React, Node.js, MangoDB frameworks for 3+ years.
               </p>
             </div>
             
@@ -549,7 +549,7 @@ const Home = () => {
                 Full-Stack &<br />AI Dev
               </h3>
               <p className="expertise-description">
-                Skilled in developing full-stack applications with Node.js, Express, MySQL, and integrating AI solutions using Gemini API.
+                Skilled in developing full-stack applications with Node.js, Express, MangoDB, and integrating AI solutions using Gemini API.
               </p>
             </div>
           </div>
@@ -558,7 +558,7 @@ const Home = () => {
             <blockquote>
               Sometimes the best way to solve a problem is to help others.
             </blockquote>
-            <cite>— Uncle Iroh, 'Avatar: The Last Airbender'</cite>
+            <cite> Uncle Iroh, 'Avatar: The Last Airbender'</cite>
           </div>
         </div>
       </section>
@@ -679,24 +679,24 @@ const Home = () => {
             <h2 className="section-title">Projects</h2>
           </div>
           <div className="projects-list">
-            <Link to="/projects/dev-genie" className="project-item">
+            <Link to="/projects/parma-pro" className="project-item">
               <div className="project-item-preview">
                 <img
-                  src={devGenieScreenshot}
-                  alt="DevGenie project interface"
+                  src={ParmaProScreenshot}
+                  alt="ParmaPro project interface"
                   loading="lazy"
                 />
               </div>
               <div className="project-item-content">
                 <div className="project-item-header">
-                  <h3 className="project-item-title">DevGenie</h3>
+                  <h3 className="project-item-title">Parmacy Production</h3>
                   <span className="project-item-badge">
-                    <FaTrophy className="badge-icon-small" /> Winner
+                    
                   </span>
                 </div>
-                <p className="project-item-description">AI-Powered Project Generator – Automates software project setup with natural language processing</p>
+                <p className="project-item-description">AI-Powered Pharmaceutical Assistant – Automates production workflow creation with regulatory compliance validation</p>
                 <div className="project-item-meta">
-                  <span className="project-item-category">AI & ML • Web Development</span>
+                  <span className="project-item-category">React • Node.js • Web Development</span>
                 </div>
               </div>
               <div className="project-item-arrow">
@@ -704,21 +704,21 @@ const Home = () => {
               </div>
             </Link>
             
-            <Link to="/projects/lingual-learn" className="project-item">
+            <Link to="/projects/nutration-harm" className="project-item">
               <div className="project-item-preview">
                 <img
-                  src={languageLearnScreenshot}
-                  alt="Lingual Learn project interface"
+                  src={NutrationHarmScreenshot}
+                  alt="Nutration Harm project interface"
                   loading="lazy"
                 />
               </div>
               <div className="project-item-content">
                 <div className="project-item-header">
-                  <h3 className="project-item-title">Lingual Learn</h3>
+                  <h3 className="project-item-title">Nutration Harmony</h3>
                 </div>
-                <p className="project-item-description">AI-powered language learning platform with interactive lessons, progress tracking, and community forum</p>
+                <p className="project-item-description">AI-powered nutrition platform with personalized meal planning, progress tracking, and community support</p>
                 <div className="project-item-meta">
-                  <span className="project-item-category">AI & ML • Web Development</span>
+                  <span className="project-item-category">React • Node.js • Web Development</span>
                 </div>
               </div>
               <div className="project-item-arrow">
@@ -726,19 +726,19 @@ const Home = () => {
               </div>
             </Link>
             
-            <Link to="/projects/online-compiler" className="project-item">
+            <Link to="/projects/doctor-app" className="project-item">
               <div className="project-item-preview">
                 <img
-                  src={onlineCompilerScreenshot}
+                  src={DoctorAppScreenshot}
                   alt="Online Web Compiler interface"
                   loading="lazy"
                 />
               </div>
               <div className="project-item-content">
                 <div className="project-item-header">
-                  <h3 className="project-item-title">Online Web Compiler</h3>
-                </div>
-                <p className="project-item-description">Full-stack web application for writing, compiling, and executing code in multiple programming languages</p>
+                  <h3 className="project-item-title">Doctor Appointment Website</h3> 
+                  </div> 
+                  <p className="project-item-description">Full-stack web application for scheduling, managing, and conducting healthcare appointments with virtual consultations</p>
                 <div className="project-item-meta">
                   <span className="project-item-category">Web Development • Full-Stack</span>
                 </div>
@@ -748,19 +748,19 @@ const Home = () => {
               </div>
             </Link>
             
-            <Link to="/projects/freshman-exam" className="project-item">
+            <Link to="/projects/online-course" className="project-item">
               <div className="project-item-preview">
                 <img
-                  src={freshmanExamScreenshot}
-                  alt="Freshman Exam portal interface"
+                  src={OnlineCourseScreenshot}
+                  alt="ONline Course portal interface"
                   loading="lazy"
                 />
               </div>
               <div className="project-item-content">
                 <div className="project-item-header">
-                  <h3 className="project-item-title">Freshman Exam Portal</h3>
-                </div>
-                <p className="project-item-description">University exam preparation portal providing access to midterm and final exam papers from various institutions</p>
+                  <h3 className="project-item-title">Online Course Portal</h3>
+                   </div>
+                    <p className="project-item-description">A comprehensive educational platform for course management, material access, and progress tracking across multiple subjects</p>
                 <div className="project-item-meta">
                   <span className="project-item-category">Web Development</span>
                 </div>
@@ -785,7 +785,7 @@ const Home = () => {
             <div className="experience-item">
               <div className="experience-header">
                 <h3 className="experience-role">Full-Stack Developer</h3>
-                <span className="experience-period">2022 - Present</span>
+                <span className="experience-period">2023 - Present</span>
               </div>
               <p className="experience-location">Remote</p>
               <p className="experience-description">
@@ -795,7 +795,7 @@ const Home = () => {
               <div className="experience-tags">
                 <span className="tag">React</span>
                 <span className="tag">Node.js</span>
-                <span className="tag">MySQL</span>
+                <span className="tag">MangoDB</span>
                 <span className="tag">AI/ML</span>
               </div>
             </div>
@@ -807,15 +807,12 @@ const Home = () => {
       <section className="contact-section" id="contact" ref={addToRefs}>
         <div className="container">
           <div className="contact-content">
-            <h2 className="contact-title">Available for select freelance opportunities</h2>
-            <p className="contact-subtitle">
-              Have an exciting project you need help with?<br />
-              Send me an email or contact me via instant message!
-            </p>
+            <h2 className="contact-title">Let's Build Something Impactful Together</h2>
+             <p className="contact-subtitle"> Have an idea that bridges technology and well-being?<br /> I'd love to hear about your project get in touch to start the conversation. </p>
             
             <div className="contact-info">
               <a href="mailto:ruthgizat32@gmail.com" className="contact-email">
-                <FaEnvelope /> ruthgizat32@gmail.com
+                <FaEnvelope /> mekdesw60@gmail.com
               </a>
             </div>
             

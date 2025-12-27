@@ -49,7 +49,7 @@ const Footer = () => {
       </div>
 
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} Ruth Gizat. All Rights Reserved.</p>
+        <p>© {new Date().getFullYear()} Mekdes Wale. All Rights Reserved.</p>
       </div>
     </footer>
   );

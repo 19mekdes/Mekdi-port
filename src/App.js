@@ -4,10 +4,10 @@ import Navbar from "./components/Common/Navbar";
 import Footer from "./components/Common/Footer";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
-import DevGenie from "./pages/DevGenie";
-import LingualLearn from "./pages/LingualLearn";
-import OnlineCompiler from "./pages/OnlineCompiler";
-import FreshmanExam from "./pages/FreshmanExam";
+import ParmaPro from "./pages/ParmaPro";
+import NutrationHarm from "./pages/NutrationHarm";
+import DoctorApp from "./pages/DoctorApp";
+import OnlineCourse from "./pages/OnlineCourse";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
 import "./App.css";
@@ -21,10 +21,10 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/projects" element={<Projects />} />
-            <Route path="/projects/dev-genie" element={<DevGenie />} />
-            <Route path="/projects/lingual-learn" element={<LingualLearn />} />
-            <Route path="/projects/online-compiler" element={<OnlineCompiler />} />
-            <Route path="/projects/freshman-exam" element={<FreshmanExam />} />
+            <Route path="/projects/parma-pro" element={<ParmaPro />} />
+            <Route path="/projects/nutration-harm" element={<NutrationHarm />} />
+            <Route path="/projects/doctor-app" element={<DoctorApp />} />
+            <Route path="/projects/online-course" element={<OnlineCourse />} />
             <Route path="/admin/login" element={<AdminLogin />} />
             <Route path="/admin/dashboard" element={<AdminDashboard />} />
           </Routes>
